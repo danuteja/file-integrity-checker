@@ -1,0 +1,2 @@
+Quarterly notes for the integrity demo.
+Nothing secret here: this file exists so the checker has something to hash.
